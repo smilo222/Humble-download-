@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humble Downloader - #1 Video Downloader 2025</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <canvas id="bgCanvas"></canvas>
+    
+    <div class="container">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="status">
+                <span class="status-dot online"></span>
+                <span>Live • 99.9% Success Rate</span>
+            </div>
+            <div class="stats">
+                <span>🎯 2.4M+ Downloads</span>
+                <span>⚡ <span id="speed">1.2</span>GB/s</span>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-badge">
+                <i class="fas fa-crown"></i> #1 Video Downloader 2025
+            </div>
+            <div class="logo futuristic-glow">
+                <div class="heart-neon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1>Humble<span>Downloader</span></h1>
+            </div>
+            <p class="hero-subtitle">Download TikTok, Instagram, YouTube, Twitter videos in HD. No watermarks, no limits, instant.</p>
+            
+            <!-- Ratings Section -->
+            <div class="ratings">
+                <div class="rating-item">
+                    <div class="stars">★★★★★</div>
+                    <span>4.9/5</span>
+                </div>
+                <div class="rating-item">
+                    <i class="fab fa-trustpilot"></i>
+                    <span>127K Reviews</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Why Choose Us -->
+        <section class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Lightning Fast</h3>
+                <p>Downloads in <strong>3 seconds</strong> average</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎥</div>
+                <h3>No Watermarks</h3>
+                <p>Clean HD videos, always</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🆓</div>
+                <h3>100% Free</h3>
+                <p>Forever free, no limits</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privacy First</h3>
+                <p>No tracking, no login required</p>
+            </div>
+        </section>
+
+        <!-- Main Input -->
+        <div class="input-section neon-glow">
+            <div class="input-wrapper">
+                <input 
+                    type="url" 
+                    id="videoUrl"
+                    placeholder="🔗 Paste any video link here (TikTok, IG, YouTube, Twitter...)"
+                />
+                <button id="fetchBtn" type="submit">
+                    <div class="scan-line"></div>
+                    <i class="fas fa-rocket"></i>
+                    <span id="btnText">Analyze Video</span>
+                </button>
+            </div>
+            <div class="supported-platforms">
+                <span>Supports:</span>
+                <i class="fab fa-tiktok"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-facebook"></i>
+            </div>
+        </div>
+
+        <!-- Loading -->
+        <div id="loading" class="loading futuristic-loading hidden">
+            <div class="matrix-loader">
+                <div class="matrix-line"></div>
+                <div class="matrix-line"></div>
+                <div class="matrix-line"></div>
+            </div>
+            <p>Analyzing video source <span id="progress">42</span>%</p>
+        </div>
+
+        <!-- Error -->
+        <div id="errorMsg" class="error futuristic-error hidden">
+            <div class="error-glow">
+                <i class="fas fa-bug"></i>
+            </div>
+            <span id="errorText">Video not found</span>
+        </div>
+
+        <!-- Result -->
+        <div id="videoResult" class="result futuristic-card hidden">
+            <div class="result-header">
+                <div class="video-stats">
+                    <span class="quality-badge">HD 1080p</span>
+                    <span class="duration">2:34</span>
+                </div>
+                <h2 id="videoTitle">Video Downloaded Successfully</h2>
+                <div class="platform-badge futuristic-badge" id="platformBadge">
+                    TikTok
+                </div>
+            </div>
+            
+            <div id="thumbnail" class="thumbnail">
+                <img src="" alt="Video Preview">
+                <div class="play-overlay">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+            
+            <div class="download-section">
+                <button id="downloadBtn" class="download-btn primary-glow">
+                    <i class="fas fa-download"></i>
+                    <span>Download HD Video (25MB)</span>
+                    <div class="progress-ring">
+                        <svg>
+                            <circle class="progress-bg"></circle>
+                            <circle class="progress-fill"></circle>
+                        </svg>
+                    </div>
+                </button>
+                <button id="audioBtn" class="download-btn secondary-glow">
+                    <i class="fas fa-music"></i>
+                    Download MP3 Audio
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="futuristic-footer">
+        <div class="footer-content">
+            <p><i class="fas fa-heart heart-glow"></i> Created with ❤️ by <strong>Jay Jay</strong></p>
+            <div class="footer-stats">
+                <span>2.4M+ users</span>
+                <span>100% uptime</span>
+                <span>Global CDN</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
